@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the Company Registration (CR)?",
+    "answer": "The Company Registration is a digital platform within EnviroTrack that allows businesses and service providers to register their environmental profiles, manage compliance data, and communicate with the EMB."
+  },
+  {
+    "question": "How do I register in the Company Registration (CR)?",
+    "answer": "To register, go to the Company Registration section in EnviroTrack, click 'Plus Button,' fill out the required information such as company name, address, and contact details, then submit your registration for verification."
+  },
+  {
+    "question": "What information is required during CRS registration (CR)?",
+    "answer": "You will need to provide your company name, address, business type, contact person details, and valid environmental compliance identifiers if applicable."
+  },
+  {
+    "question": "Who can use the Company Registration (CR)?",
+    "answer": "The Company Registration is used by businesses, Pollution Control Officers (PCOs), to manage company profiles and maintain environmental compliance records within EnviroTrack."
+  },
+  {
+    "question": "Can I edit my company details after registering in Company Registration (CR)?",
+    "answer": "Yes. After registration, you can update your company information through the 'Manage Profile' section in the CRS dashboard. All changes are subject to EMB review and approval."
+  },
+  {
+    "question": "How do I verify if my company registration was approved?",
+    "answer": "Once your Company Registration is reviewed by EMB, you will receive a notification within EnviroTrack. The status will also be displayed in your CRS dashboard under 'Company Verification Status.'"
+  },
+   {
+    "question": "What are the benefits of registering in the Company Registration (CR)?",
+    "answer": "Registering in the Company Registration allows your company to streamline communication with the EMB, manage compliance records, and gain faster access to environmental permitting and reporting tools within EnviroTrack."
+  },
+  {
+    "question": "Is CR registration mandatory for all companies?",
+    "answer": "Yes. All businesses that require environmental compliance monitoring must register through the CR in EnviroTrack."
+  },
+  {
+    "question": "How do I contact support if I encounter issues with CR registration?",
+    "answer": "If you experience issues, you can reach out through the 'Help & Support' section in EnviroTrack."
+  }
+]

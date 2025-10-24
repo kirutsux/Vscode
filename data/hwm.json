@@ -1,0 +1,58 @@
+[
+  {
+    "question": "What is the purpose of the Hazardous Waste Management in EnviroTrack?",
+    "answer": "The HWM in EnviroTrack helps Pollution Control Officers (PCOs) manage, track, and document hazardous waste from generation to treatment while ensuring compliance with EMB regulations."
+  },
+  {
+    "question": "How do I start the hazardous waste management process?",
+    "answer": "Start by recording waste generation details in Step 1, including company information, type and quantity of waste, waste code, storage location, and uploading the required documents such as the waste inventory report and photos."
+  },
+  {
+    "question": "What details do I need to input in the Waste Generation step?",
+    "answer": "You must input your company name, address, PCO contact details, EMB registration number, waste name, type, code, quantity, storage location, date of generation, and upload supporting documents."
+  },
+  {
+    "question": "How do I book a transporter for hazardous waste?",
+    "answer": "In Step 2, view the list of accredited transporters, select your preferred one, input transport details such as type and quantity of waste, pickup schedule, and upload necessary permits before submitting the booking."
+  },
+  {
+    "question": "How do I pay the transporter for their service?",
+    "answer": "Once your booking is accepted, the system generates a payment order. You can pay the transporter directly and upload proof of payment. The transporter will confirm receipt, updating the status to 'Paid.'"
+  },
+  {
+    "question": "How do I select a TSD Facility?",
+    "answer": "In Step 3, view available TSD facilities, select one compatible with your waste type, enter the treatment information, upload required certificates, and submit your booking for approval."
+  },
+  {
+    "question": "How do I pay the TSD Facility for treatment?",
+    "answer": "After your TSD booking is approved, the system provides a treatment fee invoice. Pay the TSD Facility directly and upload proof of payment. The TSD confirms and updates the status to 'Paid.'"
+  },
+  {
+    "question": "How do I apply for a Permit to Transport (PTT)?",
+    "answer": "In Step 4, select your approved generator record, confirmed transporter, and TSD facility. Upload PTT requirements and submit your application. Once marked 'For Payment,' pay the permit fee and upload proof of payment for EMB verification."
+  },
+  {
+    "question": "Where can I upload proof of payment for the Permit to Transport?",
+    "answer": "You can upload your payment proof directly in the PTT application section. The EMB will review and mark the status as 'Paid' once verified."
+  },
+  {
+    "question": "What happens after my PTT is approved?",
+    "answer": "Once approved, you will receive a notifications that your PTT is approved. You can then generate the Waste Manifest to track the transport and treatment of your hazardous waste."
+  },
+  {
+    "question": "How is the transport of waste monitored?",
+    "answer": "The transporter updates the status to 'In Transit' once hauling starts and confirms delivery to the TSD facility. The TSD then records treatment details and uploads the Certificate of Treatment."
+  },
+  {
+    "question": "What is included in the Waste Manifest?",
+    "answer": "The Waste Manifest includes the PTT number, generator, transporter, and TSD information, waste type and quantity, and transport and treatment details for complete tracking."
+  },
+  {
+    "question": "How do I know if my hazardous waste process is completed?",
+    "answer": "Once all steps are verified and the TSD uploads the Certificate of Treatment, the system automatically marks the process as 'Completed' and stores all records for compliance monitoring."
+  },
+  {
+    "question": "Can I monitor the status of my applications and payments?",
+    "answer": "Yes, you can view the status of all applications, payments, and manifests in your PCO dashboard under the HWM module."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What is the Online Permitting and Monitoring)?",
+    "answer": "The OPMS in EnviroTrack allows businesses to apply for and monitor environmental permits such as the Discharge Permit and Permit to Operate. It simplifies submission, tracking, and approval through an online platform."
+  },
+  {
+    "question": "How do I apply for a Discharge Permit?",
+    "answer": "To apply for a Discharge Permit, go to the OPMS section in EnviroTrack, select 'Apply for Discharge Permit,' and complete the required form with company details, wastewater sources, treatment methods, and attach supporting documents."
+  },
+  {
+    "question": "How do I apply for a Permit to Operate (PTO)?",
+    "answer": "In the OPM dashboard, choose 'Apply for Permit to Operate' and fill out the form with establishment details, pollution sources, control equipment, and upload the necessary documents before submitting."
+  },
+  {
+    "question": "Can I apply for multiple permits under OPMS?",
+    "answer": "Yes. You can apply for multiple permits such as the Discharge Permit and Permit to Operate, provided your company meets the specific requirements for each."
+  },
+  {
+    "question": "Where can I view my submitted applications?",
+    "answer": "All submitted applications can be viewed under 'Your Submitted Applications' in the OPMS dashboard. Each entry shows the permit type, status, and submission date."
+  },
+  {
+    "question": "How do I track the status of my application?",
+    "answer": "After submission, your application status can be monitored in the OPMS dashboard. Statuses such as Pending, Under Review, Approved, or Rejected will be displayed in real time."
+  },
+  {
+    "question": "Do I need to pay for permit applications?",
+    "answer": "Yes. You will be prompted to complete the payment within the OPM after submitting your application."
+  },
+  {
+    "question": "How do I know if my payment was successful?",
+    "answer": "After successful payment, the application will display a 'Paid' label with transaction details in the permit information section."
+  },
+  {
+    "question": "What happens after my application is approved?",
+    "answer": "Once your application is approved by the Environmental Management Bureau (EMB), you will receive a notification in EnviroTrack."
+  },
+  {
+    "question": "What should I do if my application is rejected?",
+    "answer": "If your application is rejected, you will receive remarks or reasons from the EMB reviewer. You may revise and resubmit your application through the OPMS dashboard."
+  },
+  {
+    "question": "Can the EMB access my submitted applications?",
+    "answer": "Yes. The EMB can review, approve, or reject all submitted applications from businesses within the OPMS system."
+  },
+  {
+    "question": "Is there a deadline for submitting permit applications?",
+    "answer": "Deadlines may vary depending on permit type and EMB guidelines. EnviroTrack provides notifications to remind users before submission deadlines."
+  },
+  {
+    "question": "Can I update my application after submission?",
+    "answer": "You can only update an application if it has not yet been reviewed by the EMB. Once the status changes to 'Under Review,' editing is disabled."
+  },
+  {
+    "question": "How long does it take to process an OPMS application?",
+    "answer": "Processing time depends on the completeness of the documents and EMB review workload. Typically, Discharge Permits and PTOs take several working days to weeks to process."
+  },
+  {
+    "question": "Who can I contact for issues in my OPMS application?",
+    "answer": "You can use the FAQ Assistant for automated help or contact the EMB support team directly through the 'Help and Support' section in EnviroTrack."
+  }
+]

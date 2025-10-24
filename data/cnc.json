@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is a Certificate of Non-Coverage (CNC)?",
+    "answer": "A Certificate of Non-Coverage (CNC) is issued by the Environmental Management Bureau (EMB) to projects or activities that are not covered by the Environmental Impact Statement (EIS) System. It certifies that the project has no significant environmental impact and does not require an Environmental Compliance Certificate (ECC)."
+  },
+  {
+    "question": "How do I apply for a Certificate of Non-Coverage?",
+    "answer": "You can apply for a CNC directly through the CNC feature in the EnviroTrack dashboard. Simply fill out the CNC application form, upload the required documents, and submit your application for EMB review and approval."
+  },
+  {
+    "question": "What are the requirements for CNC application?",
+    "answer": "The typical requirements include a project description, location map, photos of the project site, and a sworn statement of non-coverage. Requirements may vary depending on your local EMB office."
+  },
+  {
+    "question": "How long does it take to process a CNC application?",
+    "answer": "The processing time usually takes 7–15 working days after submission, depending on the completeness of your documents and the volume of applications being handled by the EMB."
+  },
+  {
+    "question": "How will I know if my CNC application has been approved?",
+    "answer": "Once the EMB reviews and approves your application, the status in your EnviroTrack dashboard will change to 'Approved', and you will receive a notification."
+  },
+  {
+    "question": "What should I do if my CNC application is rejected?",
+    "answer": "If your CNC application is rejected, check the feedback or reason for rejection in your EnviroTrack dashboard. You may edit and re-submit your application with the corrected information or additional documents."
+  },
+  {
+    "question": "Can I edit my CNC application after submitting it?",
+    "answer": "You can only edit your CNC application before it is reviewed by the EMB. Once it is under evaluation, editing will be disabled until feedback is given."
+  },
+  {
+    "question": "Do I need to pay for a CNC application?",
+    "answer": "Currently, there is no fee required for CNC application. However, always check the latest EMB guidelines through EnviroTrack for any updates on payment requirements."
+  },
+  {
+    "question": "What is the difference between CNC and ECC?",
+    "answer": "A CNC is for projects not covered by the Environmental Impact Statement (EIS) System, meaning they pose minimal environmental impact. An ECC, on the other hand, is required for projects that may have significant environmental effects and must undergo environmental impact assessment."
+  },
+  {
+    "question": "Who is eligible to apply for a CNC?",
+    "answer": "Any project proponent, business owner, or organization whose project activities are not included in the coverage of the EIS System may apply for a CNC through the EnviroTrack CNC feature."
+  }
+]

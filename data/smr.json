@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What is a Self-Monitoring Report (SMR)?",
+    "answer": "A Self-Monitoring Report (SMR) is a periodic report submitted by establishments to the Environmental Management Bureau (EMB) to monitor their compliance with environmental laws, permits, and standards. It includes data on air, water, and waste management activities."
+  },
+  {
+    "question": "Who is required to submit a Self-Monitoring Report?",
+    "answer": "All registered companies with environmental permits, such as Discharge Permits or Permits to Operate, are required to submit SMRs to the EMB on a quarterly basis."
+  },
+  {
+    "question": "How do I submit a Self-Monitoring Report?",
+    "answer": "To submit an SMR: (1) Register your company in the Company Registration System (CRS); (2) Go to the SMR section in your dashboard; (3) Fill in all the required fields accurately; (4) Upload supporting data and documents; (5) Click 'Submit' for evaluation by EMB."
+  },
+  {
+    "question": "What information should I include in my SMR?",
+    "answer": "Your SMR must include general company information, PCO details, air emission data, water quality data, hazardous waste generation, solid waste management activities, and compliance monitoring records."
+  },
+  {
+    "question": "Can I automate the data entry for SMR?",
+    "answer": "Yes. EnviroTrack features an automated reporting system that retrieves and compiles environmental data such as discharge readings, equipment logs, and waste generation records to pre-fill sections of the SMR."
+  },
+  {
+    "question": "Can I edit my SMR after submission?",
+    "answer": "You can only edit your SMR before it is evaluated by the EMB. Once the status changes to 'Under Evaluation,' editing is locked until feedback is provided."
+  },
+  {
+    "question": "What happens after I submit my SMR?",
+    "answer": "After submission, your SMR status will appear as 'For Evaluation by EMB.' Once reviewed, you will receive a notification indicating whether your report is 'Sufficient' or 'Deficient,' with remarks provided by EMB evaluators."
+  },
+  {
+    "question": "How do I know if my SMR is approved?",
+    "answer": "You can check the SMR dashboard in EnviroTrack. Approved SMRs are marked as 'Sufficient' and archived in your company’s compliance history."
+  },
+  {
+    "question": "What should I do if my SMR is marked as deficient?",
+    "answer": "If your SMR is marked as 'Deficient,' review the EMB remarks in your notification section. You can revise the report, attach missing data or documents, and re-submit it for re-evaluation."
+  },
+  {
+    "question": "Can I upload supporting documents in my SMR submission?",
+    "answer": "Yes. You must upload supporting files such as laboratory test results, calibration records, photos, or compliance certificates depending on your permit type."
+  },
+  {
+    "question": "Is there a submission deadline for SMR?",
+    "answer": "Yes. The SMR is required quarterly — typically due every 15th day of the month following each quarter (e.g., January–March reports are due by April 15)."
+  },
+  {
+    "question": "How will I receive feedback from the EMB?",
+    "answer": "The EMB evaluator will provide feedback directly in the system. You will receive a real-time notification and see remarks in your SMR dashboard."
+  },
+  {
+    "question": "Can I view previous SMR submissions?",
+    "answer": "Yes. All previously submitted SMRs are stored in your SMR dashboard history with their corresponding evaluation results and submission dates."
+  },
+  {
+    "question": "Who evaluates the SMR?",
+    "answer": "The EMB environmental specialists evaluate submitted SMRs to ensure compliance with environmental standards and to verify data consistency with issued permits."
+  },
+  {
+    "question": "Does the SMR system notify users before deadlines?",
+    "answer": "Yes. EnviroTrack sends automated reminders to Pollution Control Officers (PCOs) and company representatives before SMR submission deadlines."
+  },
+  {
+    "question": "What is the purpose of the automated reporting feature in SMR?",
+    "answer": "The automated reporting feature reduces manual work by gathering environmental data from integrated systems and generating draft SMRs ready for review before final submission."
+  },
+  {
+    "question": "What are the possible SMR statuses displayed in the dashboard?",
+    "answer": "Possible SMR statuses include: 'Draft', 'For Submission', 'For Evaluation by EMB', 'Deficient', and 'Sufficient (Approved)'."
+  },
+  {
+    "question": "Can the EMB return an SMR for revision?",
+    "answer": "Yes. If discrepancies or missing data are found, the EMB can return your SMR for revision, and the system will notify you automatically."
+  },
+  {
+    "question": "How does the SMR link to other EnviroTrack modules?",
+    "answer": "The SMR pulls data from the Company Registration System (CRS), Hazardous Waste Management (HWM), and Online Permitting and Monitoring System (OPMS) to ensure all compliance records are consistent and complete."
+  },
+  {
+    "question": "Who can I contact for SMR submission issues?",
+    "answer": "You can contact the EMB through the 'Help and Support' section or use the built-in FAQ Assistant in EnviroTrack for immediate guidance."
+  }
+]

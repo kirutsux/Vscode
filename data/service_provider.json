@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What is the role of a Service Provider in the Hazardous Waste Manifest System?",
+    "answer": "Service Providers include Transporters and TSD Facilities. They manage hazardous waste collection, transport, treatment, and disposal processes in coordination with PCOs and the EMB."
+  },
+  {
+    "question": "How do Transporters receive booking requests?",
+    "answer": "Transporters can view incoming booking requests in the 'Transporter Bookings' section of the Service Provider Dashboard. Each request includes generator details, waste type, pickup address, schedule, and attached documents."
+  },
+  {
+    "question": "What information is shown in a Transporter booking request?",
+    "answer": "Each booking displays the generator company name, waste type and quantity, pickup address, preferred schedule, notes or special handling instructions, and any attached documents like transport plans or permits."
+  },
+  {
+    "question": "How can a Transporter confirm or reject a booking?",
+    "answer": "Transporters can review the booking details and choose to accept or reject it. Accepted bookings are marked as 'Confirmed' and stored in Firestore under transporter_bookings."
+  },
+  {
+    "question": "How is payment handled for Transporter services?",
+    "answer": "After a booking is confirmed, an invoice is automatically generated. The PCO pays the Transporter directly and uploads proof of payment, which the Transporter reviews and marks as 'Paid' or 'Payment Rejected.'"
+  },
+  {
+    "question": "How do Transporters update waste pickup and delivery progress?",
+    "answer": "Transporters mark each stage — 'Ready for Pickup,' 'In Transit,' and 'Delivered.' They record pickup date, driver name, vehicle plate number, quantity collected, and remarks on container conditions."
+  },
+  {
+    "question": "What documents do Transporters upload upon delivery?",
+    "answer": "Upon completing delivery, Transporters upload a Delivery Receipt or Waste Transport Record to confirm arrival at the TSD Facility."
+  },
+  {
+    "question": "When is a Transporter’s booking marked as completed?",
+    "answer": "Once the TSD Facility confirms receipt of the waste, the Transporter’s booking is automatically marked as 'Completed.' All transport data is linked to the Waste Manifest record."
+  },
+  {
+    "question": "How do TSD Facilities receive booking requests?",
+    "answer": "TSD Facilities can view incoming requests in the 'TSD Bookings' section of their Service Provider Dashboard. Each booking includes generator details, waste type, transporter info, and uploaded documents."
+  },
+  {
+    "question": "What does a TSD Facility check before approving a booking?",
+    "answer": "The TSD Facility verifies waste compatibility, treatment capacity, and schedule availability before approving or rejecting the booking."
+  },
+  {
+    "question": "How is payment handled for TSD Facility services?",
+    "answer": "After approval, the system generates a treatment fee invoice. The PCO pays the TSD Facility directly and uploads proof of payment, which the facility validates before marking as 'Paid.'"
+  },
+  {
+    "question": "What happens when the waste arrives at the TSD Facility?",
+    "answer": "Upon delivery, the TSD Facility verifies transporter details, checks waste type and quantity, and uploads a Waste Acceptance Form or Delivery Receipt before marking the booking as 'Received.'"
+  },
+  {
+    "question": "How does the TSD Facility record treatment details?",
+    "answer": "The TSD Facility logs the treatment method, date, volume treated, and final disposal site. They also upload the Certificate of Treatment for compliance tracking."
+  },
+  {
+    "question": "When is a TSD Facility booking marked as completed?",
+    "answer": "Once the treatment or disposal is done and the Certificate of Treatment is uploaded, the system updates the status to 'Completed.'"
+  },
+  {
+    "question": "How does the system synchronize Transporter and TSD Facility data?",
+    "answer": "Both Transporter and TSD Facility records are linked to the Waste Manifest, allowing PCOs and the EMB to monitor all transactions and waste movements in real time."
+  },
+  {
+    "question": "What documents are required from Service Providers?",
+    "answer": "Typical required documents include Transport Plans, Waste Storage Permits, Delivery Receipts, Waste Acceptance Forms, and Certificates of Treatment."
+  },
+  {
+    "question": "Can Service Providers edit booking details after confirmation?",
+    "answer": "Booking details cannot be edited after confirmation, but additional documents or updates can be uploaded through the booking record."
+  },
+  {
+    "question": "How are Service Providers notified of new requests?",
+    "answer": "Transporters and TSD Facilities receive in-app notifications and dashboard alerts when new booking requests are received from PCOs."
+  },
+  {
+    "question": "Where can Service Providers view completed transactions?",
+    "answer": "All completed bookings, payments, and document records can be viewed in the 'Completed Services' section of the Service Provider Dashboard."
+  }
+]
